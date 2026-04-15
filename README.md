@@ -12,6 +12,17 @@ The project is intentionally minimal in its dependencies — it relies entirely 
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/IMG_2094.PNG" width="260" alt="Welcome screen with suggested prompts"/><br/>Welcome screen</td>
+    <td align="center"><img src="screenshots/IMG_2095.PNG" width="260" alt="Active conversation with streaming response"/><br/>Streaming response</td>
+  </tr>
+</table>
+
+---
+
 ## Features
 
 - **On-device inference** via `FoundationModels` — fully private, no network calls
